@@ -1,5 +1,3 @@
-# Ebiten
-
 ## Essential APIs:
 ### https://ebiten.org/documents/cheatsheet.html
 
