@@ -6,3 +6,6 @@ https://www.dotnetperls.com/sort-go
 
 ## map-go :
 https://www.dotnetperls.com/map-go
+
+## heap-go : 
+https://www.youtube.com/watch?v=3c-p4zWx5yU&ab_channel=BrennanFradelis
