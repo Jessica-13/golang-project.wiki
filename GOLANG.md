@@ -7,7 +7,7 @@ https://www.dotnetperls.com/sort-go
 ## map-go :
 https://www.dotnetperls.com/map-go
 
-# Go by Example: Maps 
+### Go by Example: Maps 
 https://gobyexample.com/maps
 
 ## heap-go : 
