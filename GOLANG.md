@@ -7,6 +7,8 @@ https://www.dotnetperls.com/sort-go
 ## map-go :
 https://www.dotnetperls.com/map-go
 
+Go, Graphs and Graphviz : https://tpaschalis.github.io/golang-graphviz/
+
 Go by Example: Maps : https://gobyexample.com/maps
 
 ## heap-go : 
