@@ -18,4 +18,7 @@ Graph in Golang : https://gist.github.com/douglasmakey/cf727b3c7c7b8bf4daae0a6c2
 https://www.youtube.com/watch?v=3c-p4zWx5yU&ab_channel=BrennanFradelis
 
 ## client - server :
+
+https://opensource.com/article/18/5/building-concurrent-tcp-server-go
+
 https://github.com/aaronbieber/tcp-server-client-go
