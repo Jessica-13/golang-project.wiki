@@ -19,6 +19,6 @@ https://www.youtube.com/watch?v=3c-p4zWx5yU&ab_channel=BrennanFradelis
 
 ## client - server :
 
-https://opensource.com/article/18/5/building-concurrent-tcp-server-go
+Build a concurrent TCP server in Go: https://opensource.com/article/18/5/building-concurrent-tcp-server-go
 
-https://github.com/aaronbieber/tcp-server-client-go
+GitHub: https://github.com/aaronbieber/tcp-server-client-go
