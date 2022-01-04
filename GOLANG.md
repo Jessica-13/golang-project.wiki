@@ -26,3 +26,5 @@ Socket Client : https://golangr.com/socket-client/
 GitHub: https://github.com/aaronbieber/tcp-server-client-go
 
 A Simple Go TCP Server and TCP Client : https://systembash.com/a-simple-go-tcp-server-and-tcp-client/?fbclid=IwAR1hwMJd8pZGvaRRDwO78j4VHbLSlplZ7rfJuIgQcsTWM9iy-lNpK2THRpU
+
+Strings in Go : https://go101.org/article/string.html
