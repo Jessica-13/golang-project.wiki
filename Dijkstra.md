@@ -22,3 +22,6 @@ https://github.com/ugnelis/go-dijkstra-in-parallel
 
 ## TSP on GitHub :
 https://github.com/dyxj/go-tsp
+
+## Data Structures and Algorithms in Go - Heaps
+https://www.youtube.com/watch?v=3DYIgTC4T1o
