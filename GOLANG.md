@@ -17,6 +17,8 @@ Graph in Golang : https://gist.github.com/douglasmakey/cf727b3c7c7b8bf4daae0a6c2
 ## heap-go : 
 https://www.youtube.com/watch?v=3c-p4zWx5yU&ab_channel=BrennanFradelis
 
+Heap Documentation : https://pkg.go.dev/github.com/golangplus/container/heap
+
 ## client - server :
 
 Build a concurrent TCP server in Go : https://opensource.com/article/18/5/building-concurrent-tcp-server-go
