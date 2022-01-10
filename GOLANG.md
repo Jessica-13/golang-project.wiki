@@ -18,6 +18,7 @@ Graph in Golang : https://gist.github.com/douglasmakey/cf727b3c7c7b8bf4daae0a6c2
 https://www.youtube.com/watch?v=3c-p4zWx5yU&ab_channel=BrennanFradelis
 
 Heap Documentation : https://pkg.go.dev/github.com/golangplus/container/heap
+container/heap/interfaces.go : https://github.com/golangplus/container/blob/v1.0.0/heap/interfaces.go#L4
 
 ## client - server :
 
